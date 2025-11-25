@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Caça-Palavras</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1 id="group-title">NOSSO PROJETO :)</h1>
+    <div class="theme-selector">
+      <label for="theme">Tema:</label>
+      <select id="theme">
+        <option value="geral">Geral</option>
+        <option value="musica">Música</option>
+        <option value="instrumentos">Instrumentos</option>
+        <option value="jogos">Jogos</option>
+        <option value="objetos">Objetos</option>
+        <option value="programacao">Programação</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section class="game-container">
+      <div id="wordsearch"></div>
+      <aside class="word-list">
+        <h2>Palavras para encontrar:</h2>
+        <ul id="words"></ul>
+      </aside>
+    </section>
+    <div id="message" class="hidden"></div>
+  </main>
+
+  <footer>
+    <div id="footer-editable">
+      EETEPA-BREVES <br>
+      2025 <br>
+      TURMA: PROGAMAÇÃO DE JOGOS DIGITAIS <br>
+      DESENVOLVEDORES <br>
+      ODMAR DUARTE. GUSTAVO DIAS. BRUNA LIMA. MARCOS WILLIAMS. MARCOS VINICIUS. CRISTIAN LOBATO. RIQUELME BALIEIRO.
+    </div>
+
+     <div class="mensagem" onclick="mostrarFoto()">
+        Clique nesta mensagem para mostrar a foto 👇
+    </div>
+
+    <div class="foto" id="fotoArea">
+        <img src="https://ibb.co/ZRLQ6gQk" width="300" alt="Foto exibida">
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

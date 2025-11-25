@@ -1,0 +1,166 @@
+:root {
+  --red: #e53935;
+  --black: #181818;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--black);
+  color: var(--white);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: var(--red);
+  color: var(--white);
+  padding: 1.5rem 1rem 1rem 1rem;
+  text-align: center;
+}
+
+#group-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  outline: none;
+}
+
+.theme-selector {
+  margin-top: .5rem;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.game-container {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  justify-content: center;
+}
+
+#wordsearch {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(28px,3vw));
+  grid-template-rows: repeat(12, minmax(28px,3vw));
+  gap: .15rem;
+  background: var(--black);
+  border-radius: .5rem;
+  box-shadow: 0px 4px 24px #0008;
+}
+
+.cell {
+  background: var(--white);
+  color: var(--red);
+  font-size: clamp(1.1rem,2vw,2.2rem);
+  font-weight: bold;
+  text-align: center;
+  border-radius: .25rem;
+  cursor: pointer;
+  user-select: none;
+  transition: background .15s, color .15s;
+}
+
+.cell.selected {
+  background: var(--red);
+  color: var(--white);
+}
+
+.cell.found {
+  background: #222;
+  color: #aaa;
+}
+
+.word-list {
+  min-width:180px;
+}
+
+.word-list h2 {
+  font-size:1.1rem;
+}
+
+#words {
+  list-style:none;
+  padding-left:0;
+}
+
+#words li {
+  font-size:1.15rem;
+  margin-bottom:.5em;
+}
+
+#words li.found {
+  text-decoration: line-through wavy var(--red) 2px;
+  color:#888;
+}
+
+#message {
+  margin-top:2rem;
+  padding:.8em 2em;
+  background: var(--red);
+  color:#fff;
+  border-radius:.5em;
+  font-size:1.3em;
+  font-weight:bold;
+  box-shadow:0px 2px 12px #0006;
+}
+
+.hidden {
+  display:none !important;
+}
+
+footer {
+  background:#111;
+  color:#fff;
+  padding:.8em .5em .7em .5em;
+}
+
+#footer-editable {
+  min-height:2em;
+  outline:none;
+}
+
+/* Responsivo */
+@media (max-width:900px) {
+ .game-container { flex-direction:column; align-items:center;}
+ .word-list { margin-top:1.5em;}
+ #wordsearch { grid-template-columns: repeat(12, minmax(22px,7vw)); grid-template-rows: repeat(12, minmax(22px,7vw)); }
+}
+#footer-editable {
+    text-align: center;
+}
+ .mensagem {
+            padding: 12px;
+            background: #red;
+            margin: 10px;
+            border-radius: 8px;
+            width: fit-content;
+            cursor: pointer;
+            transition: 0.2s;
+            color: white; 
+        }
+
+        .mensagem:hover {
+            background: #e1e1e1;
+        }
+
+        .foto {
+            display: none;
+            margin-top: 10px;
+        }
+
+        .foto img {
+            width: 200px;
+            border-radius: 10px;
+        }
